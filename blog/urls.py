@@ -36,4 +36,5 @@ urlpatterns = [
     
     # Logout personalizado
     path('logout/', views.custom_logout, name='logout'),
+    path('accounts/logout/', views.custom_logout),
 ]
