@@ -404,5 +404,6 @@ def custom_logout(request):
         logout(request)
         messages.success(request, 'Has cerrado sesión correctamente.')
     
+    
     # Redirigir al inicio después de mostrar la página de logout
     return render(request, 'registration/logged_out.html')
