@@ -1,0 +1,16 @@
+# Configuración alternativa sin Docker
+# Renombra este archivo a railway.json si quieres usar esta configuración
+
+{
+  "$schema": "https://railway.app/railway.schema.json",
+  "build": {
+    "builder": "NIXPACKS"
+  },
+  "deploy": {
+    "startCommand": "cd blog && gunicorn myblog.wsgi:application --bind 0.0.0.0:$PORT",
+    "healthcheckPath": "/",
+    "healthcheckTimeout": 100,
+    "restartPolicyType": "ON_FAILURE",
+    "restartPolicyMaxRetries": 10
+  }
+}
